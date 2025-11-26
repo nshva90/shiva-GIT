@@ -1,11 +1,5 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-New data ingestedg
-=======
 New data ingested
-hey, real time data
->>>>>>> feature_shiv_2
-=======
-New data ingested
-hey, real time data
->>>>>>> feature_shiv_2
+hey, real time datagit 
+
+
+I am ingesting big data
